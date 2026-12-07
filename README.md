@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=gabgab-v&label=Profile%20views&color=0e75b6&style=flat" alt="gabgab-v" /> </p>
 
-- 🔭 I’m currently working on [Pabukid](https://github.com/gabgab-v/capstone_1)
+- 🔭 I’m currently done on [Pabukid](https://github.com/gabgab-v/capstone_1)
 
 - 🌱 I’m currently learning **Python, Javascript, C#**
 
